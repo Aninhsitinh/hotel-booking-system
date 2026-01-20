@@ -1,0 +1,1 @@
+<template><div class="min-h-screen bg-background-light dark:bg-background-dark p-8"><h1 class="text-2xl font-bold">Admin Page</h1></div></template><script setup></script>

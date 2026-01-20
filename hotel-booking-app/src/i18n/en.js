@@ -1,0 +1,178 @@
+export default {
+    // Common
+    common: {
+        search: 'Search',
+        filter: 'Filter',
+        sort: 'Sort',
+        apply: 'Apply',
+        cancel: 'Cancel',
+        save: 'Save',
+        delete: 'Delete',
+        edit: 'Edit',
+        view: 'View',
+        close: 'Close',
+        back: 'Back',
+        next: 'Next',
+        previous: 'Previous',
+        submit: 'Submit',
+        confirm: 'Confirm',
+        loading: 'Loading...',
+        noResults: 'No results found',
+        error: 'An error occurred',
+        success: 'Success',
+    },
+
+    // Navigation
+    nav: {
+        home: 'Home',
+        hotels: 'Hotels',
+        destinations: 'Destinations',
+        offers: 'Offers',
+        concierge: 'Concierge',
+        profile: 'Profile',
+        bookings: 'Bookings',
+        login: 'Login',
+        register: 'Register',
+        logout: 'Logout',
+        admin: 'Admin',
+    },
+
+    // Home Page
+    home: {
+        heroTitle: 'Find your',
+        heroTitleEmphasis: 'serenity',
+        heroSubtitle: 'Curated boutique hotels and resorts designed for comfort & elegance, and unforgettable moments.',
+        searchPlaceholder: 'Destination',
+        checkIn: 'Check-in',
+        checkOut: 'Check-out',
+        guests: 'Guests & Rooms',
+        searchButton: 'Search',
+        collections: 'Curated Collections',
+        discoverByMood: 'Discover by Mood',
+        trendingDestinations: 'Trending Destinations',
+        premiumServices: 'Premium Services',
+        memberBenefits: 'Member Benefits',
+        quickAccess: 'Quick Access',
+    },
+
+    // Search & Booking
+    search: {
+        searchResults: 'Search Results',
+        foundHotels: 'Found {count} hotels',
+        adults: 'Adults',
+        children: 'Children',
+        rooms: 'Rooms',
+        adultsDesc: 'Age 13+',
+        childrenDesc: 'Age 0-12',
+        roomsDesc: 'Guest rooms',
+        guestSummary: '{count} guests, {rooms} rooms',
+        perNight: '/ night',
+        perRoom: '/ room',
+        bookNow: 'Book Now',
+        viewDetails: 'View Details',
+        checkAvailability: 'Check Availability',
+    },
+
+    // Hotel Details
+    hotel: {
+        overview: 'Overview',
+        rooms: 'Rooms',
+        amenities: 'Amenities',
+        reviews: 'Reviews',
+        location: 'Location',
+        priceFrom: 'From',
+        rating: 'Rating',
+        reviewCount: '{count} reviews',
+        roomTypes: 'Room Types',
+        selectRoom: 'Select Room',
+        roomFeatures: 'Room Features',
+        availability: 'Availability',
+        available: 'Available',
+        notAvailable: 'Not Available',
+    },
+
+    // Auth
+    auth: {
+        login: 'Login',
+        register: 'Register',
+        email: 'Email',
+        password: 'Password',
+        firstName: 'First Name',
+        lastName: 'Last Name',
+        phone: 'Phone Number',
+        rememberMe: 'Remember me',
+        forgotPassword: 'Forgot password?',
+        noAccount: "Don't have an account?",
+        haveAccount: 'Already have an account?',
+        signIn: 'Sign In',
+        signUp: 'Sign Up',
+    },
+
+    // Profile
+    profile: {
+        myProfile: 'My Profile',
+        myBookings: 'My Bookings',
+        settings: 'Settings',
+        personalInfo: 'Personal Information',
+        updateProfile: 'Update Profile',
+        changePassword: 'Change Password',
+        preferences: 'Preferences',
+        notifications: 'Notifications',
+    },
+
+    // Booking
+    booking: {
+        bookingDetails: 'Booking Details',
+        bookingConfirmed: 'Booking Confirmed',
+        bookingId: 'Booking ID',
+        hotel: 'Hotel',
+        room: 'Room',
+        checkIn: 'Check-in',
+        checkOut: 'Check-out',
+        nights: 'nights',
+        guests: 'Guests',
+        totalPrice: 'Total Price',
+        paymentMethod: 'Payment Method',
+        downloadInvoice: 'Download Invoice',
+        cancelBooking: 'Cancel Booking',
+    },
+
+    // Admin
+    admin: {
+        dashboard: 'Dashboard',
+        bookings: 'Booking Management',
+        hotels: 'Hotel Management',
+        users: 'User Management',
+        staff: 'Staff Management',
+        reports: 'Reports',
+        analytics: 'Analytics',
+        settings: 'System Settings',
+        revenue: 'Revenue',
+        occupancy: 'Occupancy Rate',
+        todaysCheckins: "Today's Check-ins",
+        todaysCheckouts: "Today's Check-outs",
+    },
+
+    // Services
+    services: {
+        roomService: 'Room Service',
+        onlineCheckin: 'Online Check-in',
+        virtualTour: '360° Virtual Tour',
+        transportTours: 'Transport & Tours',
+        loyaltyRewards: 'Loyalty Rewards',
+        guestReviews: 'Guest Reviews',
+        digitalInvoice: 'Digital Invoice',
+        helpCenter: 'Help Center',
+        specialRequests: 'Special Requests',
+    },
+
+    // Language & Currency
+    languageCurrency: {
+        language: 'Language',
+        currency: 'Currency',
+        savePreferences: 'Save Preferences',
+        preferencesSaved: 'Preferences saved!',
+        exchangeRate: 'Exchange Rate',
+        updated: 'Updated',
+    },
+}
